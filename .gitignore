@@ -1,0 +1,37 @@
+# ==============================================================
+# Advanced Web Development - Assignment 4
+# Files that must NOT be committed to GitHub
+# ==============================================================
+
+# Dependencies
+node_modules/
+
+# Environment files (contain local configuration and secrets).
+# Only .env.example (placeholders) is committed.
+# Exception: the safe submission copy prepared for the Google Form.
+.env
+.env.local
+.env.*.local
+backend/.env
+backend/.env.local
+frontend/.env
+frontend/.env.local
+!docs/submission/.env.local
+
+# Build output
+frontend/dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Generated test output
+tests/api-results.json

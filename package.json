@@ -1,0 +1,26 @@
+{
+  "name": "awd-assignment4-jwt-auth",
+  "version": "1.0.0",
+  "description": "Advanced Web Development - Assignment 4: Login/Registration system with JWT authentication (React + Express + MongoDB)",
+  "private": true,
+  "scripts": {
+    "install-all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently -n \"backend\",\"frontend\" -c \"blue\",\"green\" \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "server": "npm run dev --prefix backend",
+    "client": "npm run dev --prefix frontend",
+    "test": "node tests/api-tests.mjs"
+  },
+  "keywords": [
+    "jwt",
+    "authentication",
+    "react",
+    "express",
+    "mongodb",
+    "bcrypt"
+  ],
+  "author": "Roshaan Jamil, Umer Farooq, Roha Ali",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
